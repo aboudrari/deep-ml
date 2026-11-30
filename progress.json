@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:29:40.940Z",
+  "generated_at": "2026-11-30T11:42:47.956Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2041,6 +2041,17 @@
       "last_pushed_at": "2026-11-29T16:29:41.810Z",
       "language": "python",
       "lines": 59
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2026-11-30T11:42:47.223Z",
+      "last_pushed_at": "2026-11-30T11:42:47.223Z"
     }
   }
 }
