@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**165** solved · 151 problems · 6 labs · 8 math · 0 intuition
+**166** solved · 152 problems · 6 labs · 8 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -153,6 +153,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-07-30 | [solution](problems/1227-numerically-stable-softmax) |
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-07-11 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
 | [Precision and Recall at Threshold](https://www.deep-ml.com/problems/849) | medium | 2026-05-26 | [solution](problems/0849-precision-and-recall-at-threshold) |
+| [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-12-02 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [Sample from MLP Character Language Model](https://www.deep-ml.com/problems/991) | medium | 2026-07-23 | [solution](problems/0991-sample-from-mlp-character-language-model) |
 | [Sample Names from a Bigram Language Model](https://www.deep-ml.com/problems/984) | medium | 2026-07-25 | [solution](problems/0984-sample-names-from-a-bigram-language-model) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-07-25 | [solution](problems/0132-simulate-markov-chain-transitions) |
