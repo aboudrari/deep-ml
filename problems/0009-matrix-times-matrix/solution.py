@@ -1,17 +1,18 @@
-def matrixmul(a:list[list[int|float]],b:list[list[int|float]])-> list[list[int|float]]:
-	# Two matrices align for multiplication when: 
-        # The number of columns in matrix A equals the number of rows in matrix B
+def matrixmul(a:list[list[int|float]],
+              b:list[list[int|float]])-> list[list[int|float]]:
+
     if len(a[0]) != len(b):
         return -1
-    rows = len(a)
-    cols = len(b[0])
-    c = [[0] * cols for _ in range(rows)]
-     
-    for i in range(len(a)):        # rows of A
-        for j in range(len(b[0])): # columns of B
-            for k in range(len(b)): # accumulate
-                c[i][j] += a[i][k] * b[k][j]
+    
+    result = []
+    for row in a: # row1:[1,2] , row2:[2,4]
+        row_result = []
+        for j in range(len(b[0])): #loop over columns
+            c =0
+            for i in range(len(row)): 
+                c += row[i] * b[i][j]
+            row_result.append(c)
 
-    return c
+        result.append(row_result)
 
-
+    return result
