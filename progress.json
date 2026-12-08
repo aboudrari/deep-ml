@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:26:00.353Z",
+  "generated_at": "2026-12-08T12:19:57.835Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2257,6 +2257,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-08T11:26:02.498Z",
       "last_pushed_at": "2026-12-08T11:26:02.498Z"
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-08T12:19:56.102Z",
+      "last_pushed_at": "2026-12-08T12:19:56.102Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
