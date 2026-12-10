@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**178** solved · 152 problems · 6 labs · 10 math · 10 intuition
+**179** solved · 152 problems · 6 labs · 10 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -196,6 +196,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-03 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-10 | [solution](intuition/average-growth-average-growth) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-04 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-07 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-08 | [solution](intuition/grade-calculator-grade-calculator) |
