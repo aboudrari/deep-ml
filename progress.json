@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:19:58.050Z",
+  "generated_at": "2026-12-16T15:24:53.119Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2342,6 +2342,19 @@
       "path": "problems/0150-nesterov-accelerated-gradient-optimizer",
       "first_solved_at": "2026-12-15T17:19:57.119Z",
       "last_pushed_at": "2026-12-15T17:19:57.119Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:running-average": {
+      "kind": "intuition",
+      "id": "running-average",
+      "title": "Average on the go",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/running-average",
+      "path": "intuition/running-average-average-on-the-go",
+      "first_solved_at": "2026-12-16T15:24:51.973Z",
+      "last_pushed_at": "2026-12-16T15:24:51.973Z",
       "language": "python",
       "lines": 12
     }
