@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:43:41.075Z",
+  "generated_at": "2026-12-26T10:43:43.181Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2498,6 +2498,32 @@
       "last_pushed_at": "2026-08-06T11:41:52.468Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:1234": {
+      "kind": "problem",
+      "id": "1234",
+      "title": "One SGD Update Step",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1234",
+      "path": "problems/1234-one-sgd-update-step",
+      "first_solved_at": "2026-08-07T11:38:47.889Z",
+      "last_pushed_at": "2026-08-07T11:38:47.889Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:1235": {
+      "kind": "problem",
+      "id": "1235",
+      "title": "SGD with Momentum Step",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1235",
+      "path": "problems/1235-sgd-with-momentum-step",
+      "first_solved_at": "2026-08-07T12:08:50.514Z",
+      "last_pushed_at": "2026-08-07T12:08:50.514Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
