@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:43:38.610Z",
+  "generated_at": "2026-12-26T10:43:41.075Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2472,6 +2472,32 @@
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-08-02T14:44:56.220Z",
       "last_pushed_at": "2026-08-02T14:44:56.220Z"
+    },
+    "problem:1233": {
+      "kind": "problem",
+      "id": "1233",
+      "title": "Apply a 2D Convolution",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1233",
+      "path": "problems/1233-apply-a-2d-convolution",
+      "first_solved_at": "2026-08-06T11:35:01.029Z",
+      "last_pushed_at": "2026-08-06T11:35:01.029Z",
+      "language": "python",
+      "lines": 27
+    },
+    "lab:3480fd6b-ee7a-4afd-ba4b-5c934aeab10b": {
+      "kind": "lab",
+      "id": "3480fd6b-ee7a-4afd-ba4b-5c934aeab10b",
+      "title": "MLP with Dropout and BatchNorm",
+      "difficulty": "medium",
+      "category": "PyTorch Fundamentals",
+      "url": "https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b",
+      "path": "labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm",
+      "first_solved_at": "2026-08-06T11:41:52.468Z",
+      "last_pushed_at": "2026-08-06T11:41:52.468Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }
