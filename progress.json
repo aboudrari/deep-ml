@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:44:00.572Z",
+  "generated_at": "2026-12-26T10:44:02.712Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2663,6 +2663,30 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-08-19T12:03:54.751Z",
       "last_pushed_at": "2026-08-19T12:03:54.751Z"
+    },
+    "math:38": {
+      "kind": "math",
+      "id": "38",
+      "title": "Log-Likelihood Gradients",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/38",
+      "path": "math/0038-log-likelihood-gradients",
+      "first_solved_at": "2026-08-21T14:09:07.430Z",
+      "last_pushed_at": "2026-08-21T14:09:07.430Z"
+    },
+    "problem:219": {
+      "kind": "problem",
+      "id": "219",
+      "title": "Derivative of Softmax",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/219",
+      "path": "problems/0219-derivative-of-softmax",
+      "first_solved_at": "2026-08-21T22:04:26.160Z",
+      "last_pushed_at": "2026-08-21T22:04:26.160Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
