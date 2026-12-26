@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:43:56.138Z",
+  "generated_at": "2026-12-26T10:43:58.432Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2639,6 +2639,19 @@
       "last_pushed_at": "2026-08-17T12:48:37.774Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:57": {
+      "kind": "problem",
+      "id": "57",
+      "title": "Gauss-Seidel Method for Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/57",
+      "path": "problems/0057-gauss-seidel-method-for-solving-linear-systems",
+      "first_solved_at": "2026-08-18T14:48:25.394Z",
+      "last_pushed_at": "2026-08-18T14:48:25.394Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
