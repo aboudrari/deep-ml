@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:43:54.062Z",
+  "generated_at": "2026-12-26T10:43:56.138Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2613,6 +2613,32 @@
       "last_pushed_at": "2026-08-16T21:06:24.298Z",
       "language": "python",
       "lines": 19
+    },
+    "lab:2": {
+      "kind": "lab",
+      "id": "2",
+      "title": "MNIST: Design-Your-Own tiny Pytorch Model",
+      "difficulty": "medium",
+      "category": "Model Architecture",
+      "url": "https://www.deep-ml.com/labs/2",
+      "path": "labs/0002-mnist-design-your-own-tiny-pytorch-model",
+      "first_solved_at": "2026-08-17T11:22:25.890Z",
+      "last_pushed_at": "2026-08-17T11:22:25.890Z",
+      "language": "python",
+      "lines": 47
+    },
+    "problem:55": {
+      "kind": "problem",
+      "id": "55",
+      "title": "2D Translation Matrix Implementation",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/55",
+      "path": "problems/0055-2d-translation-matrix-implementation",
+      "first_solved_at": "2026-08-17T12:48:37.774Z",
+      "last_pushed_at": "2026-08-17T12:48:37.774Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
