@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:43:51.967Z",
+  "generated_at": "2026-12-26T10:43:54.062Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2589,6 +2589,30 @@
       "last_pushed_at": "2026-08-15T11:35:15.815Z",
       "language": "python",
       "lines": 93
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-08-16T12:28:38.822Z",
+      "last_pushed_at": "2026-08-16T12:28:38.822Z"
+    },
+    "lab:1": {
+      "kind": "lab",
+      "id": "1",
+      "title": "MNIST: Pytorch DataLoader",
+      "difficulty": "medium",
+      "category": "Data Pipelines",
+      "url": "https://www.deep-ml.com/labs/1",
+      "path": "labs/0001-mnist-pytorch-dataloader",
+      "first_solved_at": "2026-08-16T21:06:24.298Z",
+      "last_pushed_at": "2026-08-16T21:06:24.298Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
