@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:35:27.828Z",
+  "generated_at": "2026-12-27T12:35:29.929Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -3019,6 +3019,19 @@
       "last_pushed_at": "2026-09-20T18:15:05.555Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:1460": {
+      "kind": "problem",
+      "id": "1460",
+      "title": "Customers Who Never Placed an Order",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1460",
+      "path": "problems/1460-customers-who-never-placed-an-order",
+      "first_solved_at": "2026-10-15T16:54:41.290Z",
+      "last_pushed_at": "2026-10-15T16:54:41.290Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
