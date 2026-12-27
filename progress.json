@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:35:16.456Z",
+  "generated_at": "2026-12-27T12:35:18.831Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -2941,6 +2941,32 @@
       "last_pushed_at": "2026-09-04T21:33:16.285Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:1058": {
+      "kind": "problem",
+      "id": "1058",
+      "title": "Random Train/Validation/Test Split with Shuffling",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1058",
+      "path": "problems/1058-random-train-validation-test-split-with-shuffling",
+      "first_solved_at": "2026-09-10T16:19:34.375Z",
+      "last_pushed_at": "2026-09-10T16:19:34.375Z",
+      "language": "python",
+      "lines": 21
+    },
+    "problem:1080": {
+      "kind": "problem",
+      "id": "1080",
+      "title": "Generate Input-Target Batches for Language Model Training",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1080",
+      "path": "problems/1080-generate-input-target-batches-for-language-model-training",
+      "first_solved_at": "2026-09-10T17:47:45.943Z",
+      "last_pushed_at": "2026-09-10T17:47:45.943Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
