@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:35:25.696Z",
+  "generated_at": "2026-12-27T12:35:27.828Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -3006,6 +3006,19 @@
       "last_pushed_at": "2026-09-19T21:01:10.791Z",
       "language": "sql",
       "lines": 10
+    },
+    "problem:380": {
+      "kind": "problem",
+      "id": "380",
+      "title": "Byte Pair Encoding (BPE) Tokenizer",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/380",
+      "path": "problems/0380-byte-pair-encoding-bpe-tokenizer",
+      "first_solved_at": "2026-09-20T18:15:05.555Z",
+      "last_pushed_at": "2026-09-20T18:15:05.555Z",
+      "language": "python",
+      "lines": 61
     }
   }
 }
